@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="55%" stop-color="#121015" />
+      <stop offset="100%" stop-color="#1a0d0c" />
+    </linearGradient>
+    <radialGradient id="glowRed" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#e03c28" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#e03c28" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e03c28" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e03c28" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f27d42" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .cursor { animation: blink 1.05s steps(2, start) infinite; fill: #e03c28; }
+    .pulse-dot { animation: pulse 2.4s ease-in-out infinite; fill: #e03c28; }
+    .scan { animation: slide 5.5s ease-in-out infinite; }
+    @keyframes blink { to { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes slide {
+      0% { transform: translateX(-450px); opacity: 0; }
+      30% { opacity: 1; }
+      70% { opacity: 1; }
+      100% { transform: translateX(900px); opacity: 0; }
+    }
+  </style>
+  <rect width="900" height="240" rx="16" fill="url(#bgGrad)" stroke="rgba(224,60,40,0.32)" stroke-width="1.5" />
+  <rect width="900" height="240" rx="16" fill="url(#glowRed)" />
+  <rect width="900" height="240" rx="16" fill="url(#grid)" />
+  <rect class="scan" x="0" y="1" width="360" height="2" fill="url(#scanLine)" />
+  <rect x="44" y="36" width="248" height="26" rx="13" fill="rgba(224,60,40,0.12)" stroke="rgba(224,60,40,0.38)" stroke-width="1" />
+  <circle class="pulse-dot" cx="60" cy="49" r="5" />
+  <text x="74" y="53" class="mono" font-size="11.5" fill="#f27d42" letter-spacing="1.2">一期一会 · INDIE ARCHIVE</text>
+  <text x="44" y="118" class="sans" font-size="44" font-weight="800" fill="#f4f4f6" letter-spacing="-0.5">MrX <tspan fill="#e03c28">//</tspan> <tspan fill="#9898a6" font-weight="600" font-size="32">MRX0E</tspan></text>
+  <text x="44" y="158" class="mono" font-size="16" fill="#e4e4e7">Je suis le Jésus athé et le bouddha taré<tspan class="cursor" font-weight="700">_</tspan></text>
+  <text x="44" y="198" class="mono" font-size="12.5" fill="#71717a" letter-spacing="0.6">[ INDIE GAMES ]   ·   [ CREATIVE AI TOOLS ]   ·   [ 3D WEB EXPERIMENTS ]</text>
+  <g opacity="0.22" stroke="#e03c28" fill="none">
+    <circle cx="810" cy="120" r="68" stroke-width="1" stroke-dasharray="4 6" />
+    <circle cx="810" cy="120" r="44" stroke-width="1.2" />
+    <line x1="725" y1="120" x2="875" y2="120" stroke-width="0.8" />
+    <line x1="810" y1="35" x2="810" y2="205" stroke-width="0.8" />
+  </g>
+</svg>
