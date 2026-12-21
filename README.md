@@ -22,6 +22,11 @@
 
 | Project | Tag | What it is | Entry |
 | :--- | :--- | :--- | :--- |
+| **SmartIQC** | `AWS Amplify Gen 3` | AI COA 质检与供应商信任自动门 / AI COA inspector and supplier trust autogate | **[▶ Live](https://smartiqc.amplify.app)** · [Repo](https://github.com/MRX0E/smartiqc) · [Article](https://builder.aws.com/content/3NmG9U0jK5tmqsw3A0Qm7kzfZy3/smartiqc-an-ai-coa-inspector-and-supplier-trust-autogate-on-aws-amplify-gen-3) |
+| **WearGuard Desk + SpareHub** | `Agentic Web` | 制造业易损件维护的同意门控多站 Agent 网络 / Consent-gated multi-site agent network for wearing-parts maintenance | **[▶ Live](https://wearguard-desk.pages.dev/)** · [Repo](https://github.com/MRX0E/wearguard-agentic-web) |
+| **OpScope** | `JetBrains / VALORANT` | VALORANT 战术侦察与 Operator 倾向分析板 / Tactical scouting and Operator tendency profiler | **[▶ Live](https://opscope-scouting.pages.dev/)** · [Repo](https://github.com/MRX0E/opscope-valorant-scouting) |
+| **MeterSnap** | `Rokid AIUI` | Rokid 眼镜免手持仪表与铭牌读数 Agent / Hands-free meter and nameplate reading agent for Rokid | [Repo](https://github.com/MRX0E/metersnap-rokid) |
+| **Moss, the Last Lighthouse** | `Twilio Voice` | 支持打断、DTMF、静默处理与回拨记忆的语音 NPC / Voice NPC with barge-in, DTMF, silence handling, and callback memory | [Repo](https://github.com/MRX0E/lighthouse-voice-npc) |
 | **Cutover Ready** | `Atlassian Forge` | 制造业 ERP/MES 上线把关 Jira 应用，四态裁决+盲区检测+硬阻塞豁免审计 / Manufacturing ERP & MES go-live gatekeeper for Jira | — |
 | **DM Receipt** | `Shipmas Tool` | 聊天记录一键生成毒舌热敏小票 / Chat logs to thermal-receipt roast cards | [Repo](https://github.com/MRX0E/dm-receipt) |
 | **3D Aurora Wish Trees** | `WebGL / 3D` | 极光星愿版 & 可爱粒子版 3D 圣诞许愿树合集（含八音琴与小游戏） | **[▶ Tree 1](https://mrx0e.github.io/holiday-pages/tree/)** · **[▶ Tree 2](https://mrx0e.github.io/holiday-pages/tree2/)** |
