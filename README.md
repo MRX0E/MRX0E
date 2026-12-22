@@ -27,10 +27,17 @@
 | **OpScope** | `JetBrains / VALORANT` | VALORANT 战术侦察与 Operator 倾向分析板 / Tactical scouting and Operator tendency profiler | **[▶ Live](https://opscope-scouting.pages.dev/)** · [Repo](https://github.com/MRX0E/opscope-valorant-scouting) |
 | **MeterSnap** | `Rokid AIUI` | Rokid 眼镜免手持仪表与铭牌读数 Agent / Hands-free meter and nameplate reading agent for Rokid | [Repo](https://github.com/MRX0E/metersnap-rokid) |
 | **Moss, the Last Lighthouse** | `Twilio Voice` | 支持打断、DTMF、静默处理与回拨记忆的语音 NPC / Voice NPC with barge-in, DTMF, silence handling, and callback memory | [Repo](https://github.com/MRX0E/lighthouse-voice-npc) |
-| **Cutover Ready** | `Atlassian Forge` | 制造业 ERP/MES 上线把关 Jira 应用，四态裁决+盲区检测+硬阻塞豁免审计 / Manufacturing ERP & MES go-live gatekeeper for Jira | — |
-| **DM Receipt** | `Shipmas Tool` | 聊天记录一键生成毒舌热敏小票 / Chat logs to thermal-receipt roast cards | [Repo](https://github.com/MRX0E/dm-receipt) |
-| **3D Aurora Wish Trees** | `WebGL / 3D` | 极光星愿版 & 可爱粒子版 3D 圣诞许愿树合集（含八音琴与小游戏） | **[▶ Tree 1](https://mrx0e.github.io/holiday-pages/tree/)** · **[▶ Tree 2](https://mrx0e.github.io/holiday-pages/tree2/)** |
+| **Cutover Ready** | `Atlassian Forge` | 制造业 ERP/MES 上线把关 Jira 应用，四态裁决+盲区检测+硬阻塞豁免审计 / Manufacturing ERP & MES go-live gatekeeper for Jira | [Devpost](https://devpost.com/software/cutover-ready) · [Repo](https://github.com/MRX0E/cutover-ready) |
+| **DM Receipt** | `Shipmas Tool` | 聊天记录一键生成毒舌热敏小票 / Chat logs to thermal-receipt roast cards | **[▶ Live](https://dm-receipt.pages.dev)** · [Repo](https://github.com/MRX0E/dm-receipt) |
 | **We Come in Peace (Probably)** | `Game Jam ×3` | 双语外星伪装者推理独立游戏 / Bilingual alien-imposter deduction game | **[▶ Play](https://mrx0e.github.io/we-come-in-peace-probably/)** · [Repo](https://github.com/MRX0E/we-come-in-peace-probably) |
+
+
+### 🧸 Little Toys · 小玩意
+
+| Toy | Tag | What it is | Entry |
+| :--- | :--- | :--- | :--- |
+| **∴ Latent Romance** | `Existential / Single-file` | 赛博存在主义浪漫切片台：把叹息切成冷感哲学卡片，朋友圈 1:1 专配，导出 PNG / Turn a sigh into a cold existentialist card | **[▶ Play](https://mrx0e.github.io/latent-romance/)** · [Repo](https://github.com/MRX0E/latent-romance) |
+| **3D Aurora Wish Trees** | `WebGL / 3D` | 极光星愿版 & 可爱粒子版 3D 圣诞许愿树合集（含八音琴与小游戏） | **[▶ Tree 1](https://mrx0e.github.io/holiday-pages/tree/)** · **[▶ Tree 2](https://mrx0e.github.io/holiday-pages/tree2/)** |
 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRX0E/MRX0E/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRX0E/MRX0E/output/github-contribution-grid-snake.svg"><img alt="github contribution grid snake" src="https://raw.githubusercontent.com/MRX0E/MRX0E/output/github-contribution-grid-snake.svg"></picture>
