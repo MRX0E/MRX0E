@@ -38,6 +38,8 @@
 | :--- | :--- | :--- | :--- |
 | **∴ Latent Romance** | `Existential / Single-file` | 赛博存在主义浪漫切片台：把叹息切成冷感哲学卡片，朋友圈 1:1 专配，导出 PNG / Turn a sigh into a cold existentialist card | **[▶ Play](https://mrx0e.github.io/latent-romance/)** · [Repo](https://github.com/MRX0E/latent-romance) |
 | **👻 Scroll Ghost · 滚动小幽灵** | `Interactive / Single-file` | 陪你滚动逛页面的小幽灵：躲卡片探头、眼睛跟鼠标、戳它害羞计数，可爱 / 暗黑 / 天使三套皮肤 | **[▶ Play](https://mrx0e.github.io/scroll-ghost/)** · [Repo](https://github.com/MRX0E/scroll-ghost) |
+| **🐱 Rook小猫呼噜窝 & 横版K.O.大闯关** | `Game / Single-file` | Rook 做的专属猫猫游戏：撸猫养成 + 横版打飞怪物闯关/无尽模式，8-bit 音效 | **[▶ Play](https://mrx0e.github.io/rook-cat-ko/)** · [Repo](https://github.com/MRX0E/rook-cat-ko) |
+| **🫧 捏爆果味爆爆珠** | `ASMR / Mini-game` | 一划捏爆满屏果味爆爆珠的解压小游戏，已上架小红书小工具 | **[▶ Play](https://mrx0e.github.io/bobo-pop/)** · [Repo](https://github.com/MRX0E/bobo-pop) |
 | **3D Aurora Wish Trees** | `WebGL / 3D` | 极光星愿版 & 可爱粒子版 3D 圣诞许愿树合集（含八音琴与小游戏） | **[▶ Tree 1](https://mrx0e.github.io/holiday-pages/tree/)** · **[▶ Tree 2](https://mrx0e.github.io/holiday-pages/tree2/)** |
 
 
