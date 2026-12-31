@@ -11,7 +11,7 @@
   <a href="https://mrx0e.top">
     <img src="https://img.shields.io/badge/✦_MRX_BLOG-mrx0e.top-f27d42?style=for-the-badge&labelColor=121216" alt="Blog" />
   </a>&nbsp;
-  <a href="https://mrx0e.github.io/we-come-in-peace-probably/">
+  <a href="https://mrx0e.github.io/10s-hero-rush/">
     <img src="https://img.shields.io/badge/🎮_LATEST_JAM-Play_In_Browser-f4f4f6?style=for-the-badge&labelColor=121216" alt="Play Game" />
   </a>
 </div>
@@ -22,6 +22,7 @@
 
 | Project | Tag | What it is | Entry |
 | :--- | :--- | :--- | :--- |
+| **10S HERO RUSH** | `Slapjam #4` | 反套路 10 秒地牢史莱姆三星解谜与魔王反杀像素独立游戏（<110KB 单文件 · 6层微缩景观 + 4轨芯片乐）/ Reverse-RPG 10s dungeon slime puzzle & giant boss rush (<110KB single-file HTML5) | **[▶ Play](https://mrx0e.itch.io/10s-hero-rush)** · [Pages](https://mrx0e.github.io/10s-hero-rush/) · [Repo](https://github.com/MRX0E/10s-hero-rush) |
 | **SmartIQC** | `AWS Amplify Gen 3` | AI COA 质检与供应商信任自动门 / AI COA inspector and supplier trust autogate | **[▶ Live](https://smartiqc.amplify.app)** · [Repo](https://github.com/MRX0E/smartiqc) · [Article](https://builder.aws.com/content/3NmG9U0jK5tmqsw3A0Qm7kzfZy3/smartiqc-an-ai-coa-inspector-and-supplier-trust-autogate-on-aws-amplify-gen-3) |
 | **WearGuard Desk + SpareHub** | `Agentic Web` | 制造业易损件维护的同意门控多站 Agent 网络 / Consent-gated multi-site agent network for wearing-parts maintenance | **[▶ Live](https://wearguard-desk.pages.dev/)** · [Repo](https://github.com/MRX0E/wearguard-agentic-web) |
 | **OpScope** | `JetBrains / VALORANT` | VALORANT 战术侦察与 Operator 倾向分析板 / Tactical scouting and Operator tendency profiler | **[▶ Live](https://opscope-scouting.pages.dev/)** · [Repo](https://github.com/MRX0E/opscope-valorant-scouting) |
